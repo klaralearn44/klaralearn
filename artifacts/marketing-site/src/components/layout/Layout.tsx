@@ -3,6 +3,7 @@ import { useLocation } from 'wouter';
 import { TrialSignupBand } from '@/components/cta/TrialSignupBand';
 import { Navbar } from './Navbar';
 import { Footer } from './Footer';
+import { WhatsAppButton } from './WhatsAppButton';
 
 export function Layout({ children }: { children: ReactNode }) {
   const [location] = useLocation();
@@ -16,6 +17,7 @@ export function Layout({ children }: { children: ReactNode }) {
       </main>
       {showParentTrial && <TrialSignupBand />}
       <Footer />
+      <WhatsAppButton />
     </div>
   );
 }

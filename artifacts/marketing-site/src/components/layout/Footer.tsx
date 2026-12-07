@@ -1,5 +1,6 @@
 import { Link } from 'wouter';
 import { Facebook, Twitter, Instagram, Linkedin } from 'lucide-react';
+import { WHATSAPP_URL, WhatsAppIcon } from './WhatsAppButton';
 import { PARENT_SIGNUP_URL, TRIAL_BUTTON_LABEL } from '@/lib/trial-cta';
 import { familyLinks, guideLinks, locationLinks, policyLinks, subjectLinks } from '@/lib/internal-links';
 
@@ -24,6 +25,7 @@ export function Footer() {
               {TRIAL_BUTTON_LABEL}
             </a>
             <div className="flex gap-4 mt-6">
+              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label="Chat with KlaraLearn on WhatsApp" className="hover:text-white transition-colors"><WhatsAppIcon className="w-5 h-5" /></a>
               <a href="#" className="hover:text-white transition-colors"><Facebook className="w-5 h-5" /></a>
               <a href="#" className="hover:text-white transition-colors"><Twitter className="w-5 h-5" /></a>
               <a href="#" className="hover:text-white transition-colors"><Instagram className="w-5 h-5" /></a>
